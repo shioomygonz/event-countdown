@@ -39,3 +39,36 @@ AI tools were used as learning support during the development of this project. T
 ## Screenshot
 
 ![Event Countdown Application](event-countdown-screenshot.png)
+# Event Countdown
+
+## About the Project
+Breve descripción de lo que hace la aplicación.
+
+## Features
+- Select an event
+- Choose a date and time
+- Display days, hours, minutes, and seconds
+- Show a message when the event starts
+
+## Screenshot
+![Event Countdown Application](event-countdown-screenshot.png)
+
+## AI Use
+
+Several artificial intelligence tools were used as learning and development support during this project.
+
+**ChatGPT** was used to help me understand HTML, CSS, and JavaScript concepts, organize the project structure, review parts of the code, troubleshoot errors, and improve the documentation.
+
+**GitHub Copilot** was used as a coding assistant to suggest code completions, syntax, and small improvements.
+
+**Google Gemini** was used as an additional research and learning tool to compare approaches, clarify programming concepts, and review ideas related to the project.
+
+**Suno** was used to create the original concert-style music included as an additional multimedia feature.
+
+I reviewed the suggestions, tested the application, corrected problems, and made the final decisions about the design and functionality.
+
+## Live Application
+https://shioomygonz.github.io/event-countdown/
+
+## Repository
+https://github.com/shioomygonz/event-countdown
