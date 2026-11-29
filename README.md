@@ -4,7 +4,7 @@ Event Countdown is a simple web application that allows users to create a countd
 
 ## Features
 
-- Enter an event name
+- Select an event
 - Select the date and time of the event
 - Start the countdown
 - Display the remaining days, hours, minutes, and seconds
@@ -36,3 +36,6 @@ The purpose of the project is to apply basic software engineering concepts while
 ## AI Use
 
 AI tools were used as learning support during the development of this project. They helped me understand some programming concepts, organize ideas, and review parts of the project. I reviewed and tested the application to understand how the code works.
+## Screenshot
+
+![Event Countdown Application](event-countdown-screenshot.png)
