@@ -42,7 +42,7 @@ AI tools were used as learning support during the development of this project. T
 # Event Countdown
 
 ## About the Project
-Breve descripción de lo que hace la aplicación.
+Event Countdown is a web application that allows users to select an event, choose a date and time, and see the remaining time in days, hours, minutes, and seconds. When the countdown reaches zero, the application displays a message indicating that the event has started.
 
 ## Features
 - Select an event
