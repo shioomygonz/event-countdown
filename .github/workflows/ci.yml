@@ -18,8 +18,8 @@ jobs:
 
       - name: Check style.css
         run: test -f style.css
-      - name: Check broken file
-        run: test -f broken-file.js
+      - name: Check script.js
+        run: test -f script.js
 
       - name: Check JavaScript syntax
         run: node --check script.js
