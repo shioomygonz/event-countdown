@@ -1,0 +1,26 @@
+name: Event Countdown CI
+
+on:
+  push:
+    branches:
+      - week11-ci-test
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Get project files
+        uses: actions/checkout@v4
+
+      - name: Check index.html
+        run: test -f index.html
+
+      - name: Check style.css
+        run: test -f style.css
+
+      - name: Check script.js
+        run: test -f script.js
+
+      - name: Check JavaScript syntax
+        run: node --check script.js
